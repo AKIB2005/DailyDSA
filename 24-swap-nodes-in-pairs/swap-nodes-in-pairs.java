@@ -4,7 +4,6 @@ class Solution {
         ListNode dummy = new ListNode(0, head);
         ListNode prev = dummy;
 
-        // Ensure there are at least two nodes left to swap
         while (prev.next != null && prev.next.next != null) {
             ListNode first = prev.next;
             ListNode second = prev.next.next;
