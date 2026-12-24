@@ -3,7 +3,6 @@ class Solution {
 
         int n = nums.length;
 
-        // 1. Find first decreasing element from right
         int i = n - 2;
 
         while (i >= 0 && nums[i] >= nums[i + 1]) {
