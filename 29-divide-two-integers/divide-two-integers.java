@@ -14,7 +14,6 @@ class Solution {
 
         boolean isPositiveResult = (dividend > 0 && divisor > 0) || (dividend < 0 && divisor < 0);
         
-        // Convert both numbers to NEGATIVE to prevent overflow
         int negDividend = dividend > 0 ? -dividend : dividend;
         int negDivisor = divisor > 0 ? -divisor : divisor;
         
