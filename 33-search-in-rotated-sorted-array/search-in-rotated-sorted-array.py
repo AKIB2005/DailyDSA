@@ -11,7 +11,6 @@ class Solution:
             if nums[mid] == target:
                 return mid
             
-            # 2. Check if the left half is sorted
             if nums[low] <= nums[mid]:
                 # Check if target lies within the sorted left half
                 if nums[low] <= target < nums[mid]:
