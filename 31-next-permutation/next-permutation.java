@@ -9,7 +9,6 @@ class Solution {
             i--;
         }
 
-        // 2. Find element just larger than nums[i]
         if (i >= 0) {
             int j = n - 1;
 
@@ -23,7 +22,6 @@ class Solution {
             nums[j] = temp;
         }
 
-        // 3. Reverse the remaining part
         int left = i + 1;
         int right = n - 1;
 
